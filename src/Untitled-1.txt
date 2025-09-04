@@ -1,0 +1,1 @@
+GET https://newsapi.org/v2/top-headlines?country=us&apiKey=56524d36a3b845a7b76e27c92791f70a
